@@ -1,0 +1,237 @@
+(footprint "SOT105P242X150-3N"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "SOT-23-3L")
+	(tags "Integrated Circuit")
+	(property "Reference" "IC**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "82f13c13-6ed9-4921-acd1-c49e050c09ef")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "SOT105P242X150-3N"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "80fb53c0-191f-4071-8c8c-1f35dad2e019")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "44efe443-5120-4ed5-bdb9-8a9f18d5f832")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fa4861b7-1a27-4ecc-804b-f2c125b4804b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -1.725 -1.6)
+		(end -0.375 -1.6)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "21410400-e105-4c35-ae1b-d024d7b30340")
+	)
+	(fp_line
+		(start -0.025 -1.448)
+		(end 0.025 -1.448)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "40cd451e-703b-4cbf-b6a0-49635cfb060a")
+	)
+	(fp_line
+		(start -0.025 1.448)
+		(end -0.025 -1.448)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1855f3c4-1551-40bf-b47b-f68ff7bbc1ed")
+	)
+	(fp_line
+		(start 0.025 -1.448)
+		(end 0.025 1.448)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9b8888e6-572e-4c39-8f85-a11e958fbe8b")
+	)
+	(fp_line
+		(start 0.025 1.448)
+		(end -0.025 1.448)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "665c0e7d-c2b3-4a2f-ac27-3cfbb271d1c1")
+	)
+	(fp_line
+		(start -1.975 -1.77)
+		(end 1.975 -1.77)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9ec4a41d-e46c-4999-b71b-74a64188a310")
+	)
+	(fp_line
+		(start -1.975 1.77)
+		(end -1.975 -1.77)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f73352da-99bf-4a11-890c-de492320c0ff")
+	)
+	(fp_line
+		(start 1.975 -1.77)
+		(end 1.975 1.77)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4ecb7395-dac2-486a-9bf9-77e7e514e673")
+	)
+	(fp_line
+		(start 1.975 1.77)
+		(end -1.975 1.77)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8571d053-6a95-4ff0-8102-a6a0a148b9bd")
+	)
+	(fp_line
+		(start -0.7 -1.448)
+		(end 0.7 -1.448)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3a2cf64a-8cf4-4c46-8cf0-bded707ecf96")
+	)
+	(fp_line
+		(start -0.7 -0.398)
+		(end 0.35 -1.448)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "347766e2-58ce-40e3-ba16-ef40cb05bdd9")
+	)
+	(fp_line
+		(start -0.7 1.448)
+		(end -0.7 -1.448)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5fa7baec-8392-4292-b67d-fd61a697fa7c")
+	)
+	(fp_line
+		(start 0.7 -1.448)
+		(end 0.7 1.448)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "55527826-a4f0-46f8-b7ba-6ab9f975f9f0")
+	)
+	(fp_line
+		(start 0.7 1.448)
+		(end -0.7 1.448)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "783f7ed3-647a-4cc7-afa1-8774dccafaca")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "ede27cb2-5d4b-4fd8-8379-6f6d1cfa7ff2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.05 -1.05 90)
+		(size 0.6 1.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "240307dc-b151-4022-b31b-6237299b2e90")
+	)
+	(pad "2" smd rect
+		(at -1.05 1.05 90)
+		(size 0.6 1.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "99b2665d-892b-41f6-89aa-be188890150b")
+	)
+	(pad "3" smd rect
+		(at 1.05 0 90)
+		(size 0.6 1.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "5dbe4418-9bca-4ac3-9344-ba3ad34d6edc")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/libs/3D/ESDA25L.stp"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

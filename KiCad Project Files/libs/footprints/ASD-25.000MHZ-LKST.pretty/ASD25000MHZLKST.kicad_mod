@@ -1,0 +1,245 @@
+(footprint "ASD25000MHZLKST"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "ASD-25.000MHZ-LKST")
+	(tags "Crystal or Oscillator")
+	(property "Reference" "Y**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "667752e9-2428-4a87-9253-3b9c8567d61e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "ASD25000MHZLKST"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "00ceb1b4-eb93-40e4-9c62-f4e4b06f568a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ceaeab72-4b2a-4e15-b5fa-6647f8ce7919")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "975e2e52-f0e1-4b52-904b-e2b9a672e482")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -0.875 1.5)
+		(end -0.875 1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "901b5f1b-60fa-4ed3-b319-e28bcd551d40")
+	)
+	(fp_line
+		(start -0.875 1.6)
+		(end -0.875 1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4157c887-d61f-4675-b266-0a390da105e2")
+	)
+	(fp_line
+		(start -0.2 -1)
+		(end 0.2 -1)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "aa927d48-eb05-4aa6-9da5-6c38a405044a")
+	)
+	(fp_line
+		(start -0.2 1)
+		(end 0.2 1)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d69740bc-29fa-43ef-b1ea-e08eaa63562b")
+	)
+	(fp_arc
+		(start -0.875 1.5)
+		(mid -0.825 1.55)
+		(end -0.875 1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b85924db-e337-4a04-bf62-c4bb7e3ca275")
+	)
+	(fp_arc
+		(start -0.875 1.6)
+		(mid -0.925 1.55)
+		(end -0.875 1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "07b28066-47bc-4956-a596-582b4f282567")
+	)
+	(fp_line
+		(start -2.325 -2.075)
+		(end 2.325 -2.075)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "55cf11ed-6469-4509-952e-5cf17bb1b3b6")
+	)
+	(fp_line
+		(start -2.325 2.075)
+		(end -2.325 -2.075)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a5a0c5b2-6617-4811-8307-cbf15482ab2d")
+	)
+	(fp_line
+		(start 2.325 -2.075)
+		(end 2.325 2.075)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9df6aa1a-223c-48fc-a99c-a46b5e10af29")
+	)
+	(fp_line
+		(start 2.325 2.075)
+		(end -2.325 2.075)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a49eb093-7a3c-423c-9a6d-dc2100595013")
+	)
+	(fp_line
+		(start -1.25 -1)
+		(end -1.25 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4bf0cd7b-b94f-4f5a-87f9-b6e26bd66d2b")
+	)
+	(fp_line
+		(start -1.25 1)
+		(end 1.25 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "71f50901-b546-4a7a-bd86-dc4c35629b95")
+	)
+	(fp_line
+		(start 1.25 -1)
+		(end -1.25 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "295356a5-56d3-44e5-bf11-2ed0581234b5")
+	)
+	(fp_line
+		(start 1.25 1)
+		(end 1.25 -1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "166eedb3-c3ff-43d6-aa52-6a54f3d41398")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "c2292429-c265-4730-a6a7-39b31f3fa44a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -0.875 0.675 90)
+		(size 0.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "4a9c39f9-d82c-4fef-9cca-faa094bf9008")
+	)
+	(pad "2" smd rect
+		(at 0.875 0.675 90)
+		(size 0.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f8f51c4e-ae14-4660-8ff1-2b01d65536f3")
+	)
+	(pad "3" smd rect
+		(at 0.875 -0.675 90)
+		(size 0.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "8170823c-367d-45e0-85f2-db34f72ed1c6")
+	)
+	(pad "4" smd rect
+		(at -0.875 -0.675 90)
+		(size 0.8 0.9)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d5f36726-4547-4710-93a5-c02c3398e2cf")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/libs/3D/ASD-25.000MHZ-LKST.stp"
+		(offset
+			(xyz 0 0 0.3499999888)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

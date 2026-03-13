@@ -6,8 +6,12 @@
 
 # Navigation
 - [About project](#about-project)
+  - [Specification](#specification)
   - [Motivation for the project](#motivation-for-the-project)
   - [Learning outcomes](#learning-outcomes)
+  - [Block diagram](#block-diagram)
+    - [Power diagram](#power-diagram)
+    - [System diagram](#system-diagram)
   - [Design decisions](#design-decisions)
     - [Impedance values](#impedance-values)
     - [Layer stackup](#layer-stackup)
@@ -21,7 +25,6 @@
   - [Parts used](#parts-used)
   - [Development tools](#development-tools)
   - [Features](#features)
-  - [Block diagram](#block-diagram)
 - [Documentation](#documentation)
 - [Blog post](#blog-post)
 - [Project status](#project-status)
@@ -31,9 +34,18 @@
 
 # About project
 
-spark-nas is non-NDA open source 8-layer USB-C powered NAS supporting 3 SATA III 2.5-inch drives based on a custom PCB using a 4-core ARM-based CPU (Rockchip RK3568). It provides the user with a GbE Ethernet port for connectivity, 16GB of eMMC 5.1 storage and 4GB of LPDDR4x RAM.
+spark-nas is non-NDA fully open source 8-layer USB-C powered NAS supporting 3 SATA III 2.5-inch drives based on a custom PCB using a 4-core ARM-based CPU (Rockchip RK3568). It provides the user with a GbE Ethernet port for connectivity, 16GB of eMMC 5.1 storage and 4GB of LPDDR4x RAM.
 
 Even though it is fully a hobby project, it is designed for replicability by anyone and is fully documented. 
+
+## Specification
+
+- SoC: Rockchip RK3568
+- RAM: 4GB LPDDR4x 16 bit bus
+- Storage: 16GB eMMC 5.1 and SD Card for bring-up
+- Connectivity: 2x USB 2.0 Type A port and 1x HDMI port for initial configuration
+- Drive Connectivity: 3x SATA III 7-pin data connector and 3x MOLEX KK 254 connector providing 5V
+- Networking: 1x RJ45 Gigabit Ethernet port
 
 ## Motivation for the project
 
@@ -41,7 +53,17 @@ spark-nas originated from my need for a NAS that doesn't need to be very fast bu
 
 ## Learning outcomes
 
-- todo: add this at the end
+Learning outcomes will be shared after finishing project
+
+## Block diagram
+
+### Power diagram
+
+![Power diagram](Images/Power.svg)
+
+### System diagram
+
+![System diagram](Images/System.svg)
 
 ## Design decisions
 
@@ -133,10 +155,6 @@ I am a teenager whose hobby is electrical engineering. I don't have my own compa
 - 4GB LPDDR4x RAM
 - Open source
 - Full documentation
-
-## Block diagram
-
-Coming soon!
 
 # Documentation
 

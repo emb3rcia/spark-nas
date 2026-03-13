@@ -1,4 +1,8 @@
 # spark-nas
+
+# Design status: Power Distribution Network done
+# Next step: RAM routing
+
 # Navigation
 - [About project](#about-project)
   - [Motivation for the project](#motivation-for-the-project)

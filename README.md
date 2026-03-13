@@ -1,5 +1,6 @@
 # spark-nas
 
+# ⚠️ Work in progress – first hardware revision currently being designed
 # Design status: Power Distribution Network done
 # Next step: RAM routing
 
